@@ -1,0 +1,26 @@
+INF 6420 – Server URLs (Katie Rock / fn9575)
+
+Projects hub (optional):
+http://141.217.120.86/fn9575/html/inf6420-projects/index.html
+
+Project 1.1 (submit this for Project 2.1; contains the DOCX link):
+http://141.217.120.86/fn9575/html/inf6420-projects/rock-Project1.1/rock-Project1.1.index.html
+
+Project 2.1 – direct DOCX (optional reference):
+http://141.217.120.86/fn9575/html/inf6420-projects/rock-Project2.1/rock-project2.1.docx
+
+Project 2.1 – photo (optional reference):
+http://141.217.120.86/fn9575/html/inf6420-projects/rock-Project2.1/docs/myphoto.jpeg
+
+Project 2.2 – HTML conversion (primary viewing URL):
+http://141.217.120.86/fn9575/html/inf6420-projects/rock-Project2.2/rock-project2-2.html
+
+Project 3 – squirrels site entry page:
+http://141.217.120.86/fn9575/html/inf6420-projects/project3/index.html
+
+Project 3 – primary "home" page:
+http://141.217.120.86/fn9575/html/inf6420-projects/project3/home.html
+
+Notes:
+- Server is HTTP-only; browsers may warn about "insecure download" for the DOCX. Choose Keep/Keep anyway.
+- Linux paths are case-sensitive; use exact capitalization as shown.
